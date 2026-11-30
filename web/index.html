@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RoverCam Viewer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <div id="stage">
+    <video id="video" autoplay playsinline muted></video>
+    <img id="img" alt="">
+  </div>
+  <div id="bar">
+    <b>RoverCam</b> <span id="rid"></span>
+    <select id="mode">
+      <option value="auto">Auto</option>
+      <option value="local">Lokal (WiFi sama)</option>
+      <option value="online">Online (internet/4G)</option>
+    </select>
+    <button id="fs">Layar penuh</button>
+    <button id="snap">Foto</button>
+    <div id="status">Memulai...</div>
+    <div id="hint"></div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
